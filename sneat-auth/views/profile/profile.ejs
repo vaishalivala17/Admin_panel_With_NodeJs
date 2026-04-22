@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<!-- Sneat Profile with Avatar Upload -->
+<html
+  lang="en"
+  class="light-style layout-menu-fixed"
+  dir="ltr"
+  data-theme="theme-default"
+  data-assets-path="/assets/"
+  data-template="vertical-menu-template-free"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0"
+    />
+
+    <title>Account Settings - Profile | Sneat</title>
+
+    <meta name="description" content="" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon/favicon.ico" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="/assets/vendor/fonts/boxicons.css" />
+
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="/assets/vendor/css/core.css" class="template-customizer-core-css" />
+    <link rel="stylesheet" href="/assets/vendor/css/theme-default.css" class="template-customizer-theme-css" />
+    <link rel="stylesheet" href="/assets/css/demo.css" />
+
+    <!-- Vendors CSS -->
+    <link rel="stylesheet" href="/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="/assets/vendor/libs/select2/select2.css" />
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="/assets/vendor/css/pages/page-account-settings.css" />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <!-- Helpers -->
+    <script src="/assets/vendor/js/helpers.js"></script>
+
+    <!-- Config -->
+    <script src="/assets/js/config.js"></script>
+  </head>
+
+  <body>
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <!-- Menu -->
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <!-- App brand -->
+          <div class="app-brand demo">
+            <a href="/dashboard" class="app-brand-link">
+              <span class="app-brand-logo demo">
+                <svg
+                  width="25"
+                  viewBox="0 0 25 42"
+                  version="1.1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                >
+                  <title>Group 3</title>
+                  <desc>Created with Figma</desc>
+                  <g id="Brand-Logo" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                    <g id="Group" transform="translate(27.000000, 15.000000)">
+                      <path
+                        d="M13.7918663,0.358365126 L3.39788168,7.44174259 C0.566865006,9.69408886 -0.379795268,12.4788597 0.557900856,15.7960551 C0.68998853,16.2305145 1.09562888,17.7872135 3.12357076,19.2293357 C3.8146334,19.7207684 5.32369333,20.3834223 7.65075054,21.2172976 L7.59773219,21.2525164 L2.63468769,24.5493413 C0.445452254,26.3002124 0.0884951797,28.5083815 1.56381646,31.1738486 C2.83770406,32.8170431 5.20850219,33.2640127 7.09180128,32.5391577 C8.347334,32.0559211 11.4559176,30.0011079 16.4175519,26.3747182 C18.0338572,24.4997857 18.6973423,22.4544883 18.4080071,20.2388261 C17.963753,17.5346866 16.1776345,15.5799961 13.0496516,14.3747546 L10.9194936,13.4715819 L18.6192054,7.984237 L13.7918663,0.358365126 Z"
+                        id="Path"
+                        fill="#696cff"
+                      ></path>
+                      <path
+                        d="M5.47320593,6.00457225 C4.05321814,8.216144 4.36334763,10.0722806 6.40359441,11.5729822 C8.61520715,12.571656 10.0999176,13.2171421 10.8577257,13.5094407 L15.5088241,14.433041 L18.6192054,7.984237 C15.5364148,3.11535317 13.9273018,0.573395879 13.7918663,0.358365126 C13.5790555,0.511491653 10.8061687,2.3935607 5.47320593,6.00457225 Z"
+                        id="Path"
+                        fill="#FFFFFF"
+                      ></path>
+                    </g>
+                  </g>
+                </svg>
+              </span>
+              <span class="app-brand-text demo menu-text fw-bolder ms-2">Sneat</span>
+            </a>
+
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
+              <i class="bx bx-chevron-left bx-sm align-middle"></i>
+            </a>
+          </div>
+
+          <!-- Menu inner -->
+          <div class="menu-inner-shadow"></div>
+
+          <ul class="menu-inner py-1 ps-0">
+            <li class="menu-item">
+              <a href="/dashboard" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-home-circle"></i>
+                <div data-i18n="Dashboard">Dashboard</div>
+              </a>
+            </li>
+
+            <li class="menu-header small text-uppercase">
+              <span class="menu-header-text">User</span>
+            </li>
+            <li class="menu-item active">
+              <a href="/profile" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-user"></i>
+                <div data-i18n="Profile">Profile</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="/password/forgot" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-lock"></i>
+                <div data-i18n="Password">Change Password</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="/logout" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-log-out"></i>
+                <div data-i18n="Logout">Logout</div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Navbar -->
+        <nav
+          class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme"
+          id="layout-navbar"
+        >
+          <!-- Toggle for mobile -->
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)">
+              <i class="bx bx-menu bx-md"></i>
+            </a>
+          </div>
+
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <!-- Search -->
+            <div class="navbar-nav align-items-center">
+              <div class="nav-item d-flex align-items-center">
+                <i class="bx bx-search fs-4 lh-0"></i>
+                <input
+                  type="text"
+                  class="form-control border-0 shadow-none ps-1 ps-sm-2"
+                  placeholder="Search..."
+                  aria-label="Search..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- User dropdown -->
+          <div class="navbar-nav flex-row align-items-center ms-auto">
+            <div class="nav-item navbar-dropdown dropdown-user dropdown">
+              <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);" data-bs-toggle="dropdown">
+                <div class="avatar avatar-online">
+                  <img src="<%= user.profileImage || '/assets/img/avatars/1.png' %>" alt="User avatar" class="w-px-40 h-auto rounded-circle" />
+                </div>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <div class="d-flex">
+                      <div class="flex-shrink-0 me-3">
+                        <div class="avatar avatar-online">
+                          <img src="<%= user.profileImage || '/assets/img/avatars/1.png' %>" alt="User avatar" class="w-px-40 h-auto rounded-circle" />
+                        </div>
+                      </div>
+                      <div class="flex-grow-1">
+                        <span class="fw-semibold d-block mb-1"><%= user.firstName %> <%= user.LastName %></span>
+                        <small class="text-muted"><%= user.email %></small>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/profile">
+                    <i class="bx bx-user me-2"></i>
+                    <span class="align-middle">My Profile</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/password/forgot">
+                    <i class="bx bx-lock me-2"></i>
+                    <span class="align-middle">Change Password</span>
+                  </a>
+                </li>
+                <li>
+                  <div class="dropdown-divider"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="/logout">
+                    <i class="bx bx-power-off me-2"></i>
+                    <span class="align-middle">Logout</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Page content -->
+        <div class="layout-page">
+          <div class="content-wrapper">
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <h4 class="py-3 mb-4"><span class="text-muted fw-light">Account /</span> Profile</h4>
+
+              <!-- Success/Error alerts -->
+              <% if (success) { %>
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                  <%= success %>
+                  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+              <% } %>
+              <% if (error) { %>
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                  <%= error %>
+                  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+              <% } %>
+
+              <div class="row">
+                <!-- Profile Details Card -->
+                <div class="col-xl-8">
+                  <div class="card mb-4">
+                    <div class="card-header d-flex align-items-center justify-content-between">
+                      <h5 class="mb-0">Profile Details</h5>
+                      <small class="text-muted">Update your personal info</small>
+                    </div>
+                    <div class="card-body">
+                      <!-- Avatar Upload Section -->
+                      <div class="d-flex align-items-start align-items-sm-center gap-4 mb-4">
+                        <img
+                          src="<%= user.profileImage || '/assets/img/avatars/1.png' %>"
+                          alt="Profile Avatar"
+                          class="d-block rounded img-fluid w-px-100 h-px-100"
+                          height="100"
+                          width="100"
+                          id="uploadedAvatar"
+                        />
+                        <div class="button-wrapper">
+                          <label for="uploadImage" class="btn btn-primary me-2 mb-4 account-image-upload" tabindex="0">
+                            <span class="d-none d-sm-block">Upload new photo</span>
+                            <i class="bx bx-upload d-block d-sm-none"></i>
+                            <input
+                              id="uploadImage"
+                              class="account-file-input"
+                              type="file"
+                              name="profileImage"
+                              accept="image/png, image/jpeg, image/gif, image/webp"
+                              hidden
+                            />
+                          </label>
+                          <button type="button" class="btn btn-outline-secondary account-image-reset mb-4" data-bs-toggle="modal" data-bs-target="#resetImageModal">
+                            <i class="bx bx-reset d-block d-sm-none"></i>
+                            <span class="d-none d-sm-block">Reset</span>
+                          </button>
+                          <p class="text-muted mb-0">Allowed JPG, GIF or PNG. Max size of 5MB</p>
+                        </div>
+                      </div>
+
+                      <!-- Profile Form -->
+                      <form id="formAccountSettings" method="POST" action="/profile/update">
+                        <div class="row">
+                          <div class="mb-3 col-md-6">
+                            <label for="firstName" class="form-label">First Name</label>
+                            <input
+                              class="form-control"
+                              type="text"
+                              id="firstName"
+                              name="firstName"
+                              value="<%= user.firstName %>"
+                              required
+                            />
+                          </div>
+                          <div class="mb-3 col-md-6">
+                            <label for="lastName" class="form-label">Last Name</label>
+                            <input
+                              class="form-control"
+                              type="text"
+                              id="lastName"
+                              name="lastName"
+                              value="<%= user.lastName %>"
+                              required
+                            />
+                          </div>
+                          <div class="mb-3 col-md-6">
+                            <label for="email" class="form-label">Email</label>
+                            <input
+                              class="form-control"
+                              type="email"
+                              id="email"
+                              name="email"
+                              value="<%= user.email %>"
+                              disabled
+                            />
+                          </div>
+                        </div>
+                        <div class="mt-2">
+                          <button type="submit" class="btn btn-primary me-2">Save Changes</button>
+                          <a href="/dashboard" class="btn btn-outline-secondary">Cancel</a>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+
+                  <!-- Account Information -->
+                  <div class="card">
+                    <div class="card-header">
+                      <h5 class="mb-0">Account Information</h5>
+                    </div>
+                    <div class="card-body">
+                      <div class="row mb-3">
+                        <div class="col-md-6">
+                          <label class="form-label">Member Since</label>
+                          <input
+                            type="text"
+                            class="form-control"
+                            value="<%= new Date(user.createdAt || Date.now()).toLocaleDateString() %>"
+                            disabled
+                          />
+                        </div>
+                        <div class="col-md-6">
+                          <label class="form-label">Last Updated</label>
+                          <input
+                            type="text"
+                            class="form-control"
+                            value="<%= new Date(user.updatedAt || Date.now()).toLocaleDateString() %>"
+                            disabled
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer same as dashboard -->
+            <footer class="content-footer footer bg-footer-theme">
+              <div class="container-xxl d-flex flex-wrap justify-content-between py-2 flex-md-row flex-column">
+                <div class="mb-2 mb-md-0">
+                  ©
+                  <script>
+                    document.write(new Date().getFullYear());
+                  </script>
+                  , made with ❤️ by
+                  <a href="https://themeselection.com" target="_blank" class="footer-link fw-bolder">ThemeSelection</a>
+                </div>
+              </div>
+            </footer>
+            <div class="content-backdrop fade"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overlay -->
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+
+    <!-- Core JS -->
+    <script src="/assets/vendor/libs/jquery/jquery.js"></script>
+    <script src="/assets/vendor/libs/popper/popper.js"></script>
+    <script src="/assets/vendor/js/bootstrap.js"></script>
+    <script src="/assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="/assets/vendor/libs/select2/select2.js"></script>
+    <script src="/assets/vendor/js/menu.js"></script>
+
+    <!-- Main JS -->
+    <script src="/assets/js/main.js"></script>
+
+    <!-- Page JS - Account Settings -->
+    <script src="/assets/js/pages-account-settings-account.js"></script>
+
+    <!-- Custom JS for upload -->
+    <script>
+      'use strict';
+
+      document.addEventListener('DOMContentLoaded', function (e) {
+        const uploadedAvatar = document.getElementById('uploadedAvatar');
+        const fileUpload = document.getElementById('uploadImage');
+        const resetBtn = document.querySelector('.account-image-reset');
+
+        if (uploadedAvatar && fileUpload) {
+          const resetImage = uploadedAvatar.src;
+          fileUpload.onchange = function() {
+            if (this.files[0]) {
+              uploadedAvatar.src = URL.createObjectURL(this.files[0]);
+            }
+          };
+
+          resetBtn.onclick = function() {
+            fileUpload.value = '';
+            uploadedAvatar.src = resetImage;
+          };
+        }
+
+        // Form submit for image upload
+        document.getElementById('formAccountSettings').addEventListener('submit', async function(e) {
+          e.preventDefault();
+          const formData = new FormData(this);
+          try {
+            // Text fields to /update
+            const textResponse = await fetch('/profile/update', {
+              method: 'POST',
+              body: new URLSearchParams(new FormData(this).entries())
+            });
+            // Reload for image if present
+            if (fileUpload.files[0]) {
+              const imageFormData = new FormData();
+              imageFormData.append('profileImage', fileUpload.files[0]);
+              await fetch('/profile/upload-image', {
+                method: 'POST',
+                body: imageFormData
+              });
+            }
+            location.reload();
+          } catch (err) {
+            alert('Update failed: ' + err.message);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
+

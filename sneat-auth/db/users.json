@@ -1,0 +1,21 @@
+[
+  {
+    "id": "cc91a64c-c0b6-4a91-8b19-fd88251caf99",
+    "password": "$2a$10$gr7lpeqdJATR6Zh0BwuYZu6wjvU7mV86ZX/rqEdAHPPgxBIGck.3q",
+    "firstName": "Vaishali",
+    "lastName": "Vala",
+    "profileImage": "/uploads/1776856861128-695001242.png",
+    "createdAt": "2026-04-22T11:20:37.854Z",
+    "updatedAt": "2026-04-22T11:21:09.472Z"
+  },
+  {
+    "id": "2e9f1cd2-b313-467c-bbcd-26a930894bc9",
+    "email": "vaishalivala1703@gmail.com",
+    "password": "$2a$10$Ns8g8DlfsW/eWOq4Y0EQK.4j6hVHfxhrb9Ngr/qBa3tDCJqapuRvW",
+    "firstName": "Vaishali",
+    "lastName": "Vala",
+    "profileImage": null,
+    "createdAt": "2026-04-22T12:58:43.451Z",
+    "updatedAt": "2026-04-22T12:58:43.451Z"
+  }
+]
